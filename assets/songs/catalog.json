@@ -1,0 +1,12 @@
+{
+  "songs": [
+    {
+      "id": "babydoll",
+      "title": "Babydoll",
+      "artist": "Dominic Fike",
+      "cover": "assets/songs/babydoll/cover.png",
+      "audio": "assets/songs/babydoll/audio.mp3",
+      "metadata": "assets/songs/babydoll/song.json"
+    }
+  ]
+}

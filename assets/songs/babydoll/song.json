@@ -1,0 +1,1349 @@
+{
+  "id": "babydoll",
+  "title": "Babydoll",
+  "artist": "Dominic Fike",
+  "language": "en",
+  "coverPath": "assets/songs/babydoll/cover.png",
+  "audioPath": "assets/songs/babydoll/audio.mp3",
+  "songPath": "assets/songs/babydoll/song.json",
+  "durationSeconds": 98.128,
+  "phrases": [
+    {
+      "id": "001",
+      "order": 1,
+      "text": "And I can't move on, babydoll",
+      "translation": "E eu não consigo seguir em frente, boneca",
+      "words": [
+        {
+          "text": "And",
+          "translation": "E",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "can't",
+          "translation": "não consigo",
+          "standardForm": "cannot",
+          "acceptedForms": [
+            "can't",
+            "cannot",
+            "can not"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "move",
+          "translation": "seguir",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em frente",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "babydoll",
+          "translation": "boneca",
+          "standardForm": "baby doll",
+          "acceptedForms": [
+            "babydoll",
+            "baby doll"
+          ],
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/001.mp3",
+      "startSeconds": 9.82,
+      "endSeconds": 13.28
+    },
+    {
+      "id": "002",
+      "order": 2,
+      "text": "Waitin' on calls, flippin' through stations",
+      "translation": "Esperando ligações, pulando de estação em estação",
+      "words": [
+        {
+          "text": "Waitin'",
+          "translation": "esperando",
+          "standardForm": "waiting",
+          "acceptedForms": [
+            "waitin'",
+            "waitin",
+            "waiting"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "por",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "calls",
+          "translation": "ligações",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "flippin'",
+          "translation": "alternando",
+          "standardForm": "flipping",
+          "acceptedForms": [
+            "flippin'",
+            "flippin",
+            "flipping"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "through",
+          "translation": "entre",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "stations",
+          "translation": "estações",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/002.mp3",
+      "startSeconds": 13.28,
+      "endSeconds": 16.3
+    },
+    {
+      "id": "003",
+      "order": 3,
+      "text": "I'm outclassed and it's outrageous (ooh)",
+      "translation": "Eu fui superado e isso é revoltante (ooh)",
+      "words": [
+        {
+          "text": "I'm",
+          "translation": "eu fui",
+          "standardForm": "I am",
+          "acceptedForms": [
+            "I'm",
+            "I am"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "outclassed",
+          "translation": "superado",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "and",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it's",
+          "translation": "isso é",
+          "standardForm": "it is",
+          "acceptedForms": [
+            "it's",
+            "it is"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "outrageous",
+          "translation": "revoltante",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ooh",
+          "translation": "interjeição",
+          "requiredForRecognition": false,
+          "standardForm": "ooh",
+          "acceptedForms": [
+            "ooh",
+            "oh",
+            "ooh-ooh"
+          ]
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/003.mp3",
+      "startSeconds": 16.3,
+      "endSeconds": 19.02
+    },
+    {
+      "id": "004",
+      "order": 4,
+      "text": "And I'll take it all, babydoll",
+      "translation": "E vou pegar tudo para mim, boneca",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I'll",
+          "translation": "eu vou",
+          "standardForm": "I will",
+          "acceptedForms": [
+            "I'll",
+            "I will"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "take",
+          "translation": "pegar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "all",
+          "translation": "tudo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "babydoll",
+          "translation": "boneca",
+          "standardForm": "baby doll",
+          "acceptedForms": [
+            "babydoll",
+            "baby doll"
+          ],
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/004.mp3",
+      "startSeconds": 19.02,
+      "endSeconds": 24.72
+    },
+    {
+      "id": "005",
+      "order": 5,
+      "text": "Whatever's been weighin' you down",
+      "translation": "O que quer que esteja pesando em você",
+      "words": [
+        {
+          "text": "Whatever's",
+          "translation": "o que quer que",
+          "standardForm": "whatever is",
+          "acceptedForms": [
+            "Whatever's",
+            "whatever is"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "been",
+          "translation": "esteja",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "weighin'",
+          "translation": "pesando",
+          "standardForm": "weighing",
+          "acceptedForms": [
+            "weighin'",
+            "weighin",
+            "weighing"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "you",
+          "translation": "você",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "down",
+          "translation": "para baixo",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/005.mp3",
+      "startSeconds": 24.72,
+      "endSeconds": 28.14
+    },
+    {
+      "id": "006",
+      "order": 6,
+      "text": "(Eh-eh) find me on Miami concrete",
+      "translation": "(Eh-eh) me encontre no concreto de Miami",
+      "words": [
+        {
+          "text": "Eh-eh",
+          "translation": "interjeição",
+          "standardForm": "eh-eh",
+          "acceptedForms": [
+            "Eh-eh",
+            "eh-eh",
+            "eh eh"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "find",
+          "translation": "encontre",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "nas",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "Miami",
+          "translation": "Miami",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "concrete",
+          "translation": "ruas de concreto",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/006.mp3",
+      "startSeconds": 34.38,
+      "endSeconds": 36.64
+    },
+    {
+      "id": "007",
+      "order": 7,
+      "text": "Lookin' for somebody different 'cause my daddy was a pimp (ooh-ooh-ooh)",
+      "translation": "Procurando alguém diferente, porque meu pai era um cafetão (u-u-u)",
+      "words": [
+        {
+          "text": "Lookin'",
+          "translation": "procurando",
+          "standardForm": "looking",
+          "acceptedForms": [
+            "lookin'",
+            "lookin",
+            "looking"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "for",
+          "translation": "por",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "somebody",
+          "translation": "alguém",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "different",
+          "translation": "diferente",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "'cause",
+          "translation": "porque",
+          "standardForm": "because",
+          "acceptedForms": [
+            "'cause",
+            "cause",
+            "because"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "my",
+          "translation": "meu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "daddy",
+          "translation": "pai",
+          "standardForm": "father",
+          "acceptedForms": [
+            "daddy",
+            "dad",
+            "father"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "was",
+          "translation": "era",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "a",
+          "translation": "um",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pimp",
+          "translation": "cafetão",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ooh",
+          "translation": "interjeição",
+          "requiredForRecognition": false,
+          "standardForm": "ooh",
+          "acceptedForms": [
+            "ooh",
+            "oh",
+            "ooh-ooh"
+          ]
+        },
+        {
+          "text": "ooh",
+          "translation": "interjeição",
+          "requiredForRecognition": false,
+          "standardForm": "ooh",
+          "acceptedForms": [
+            "ooh",
+            "oh",
+            "ooh-ooh"
+          ]
+        },
+        {
+          "text": "ooh",
+          "translation": "interjeição",
+          "requiredForRecognition": false,
+          "standardForm": "ooh",
+          "acceptedForms": [
+            "ooh",
+            "oh",
+            "ooh-ooh"
+          ]
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/007.mp3",
+      "startSeconds": 36.64,
+      "endSeconds": 39.6
+    },
+    {
+      "id": "008",
+      "order": 8,
+      "text": "My mama had her issues, but I miss her anyway",
+      "translation": "Minha mãe tinha seus problemas, mas, de qualquer forma, sinto falta dela",
+      "words": [
+        {
+          "text": "My",
+          "translation": "minha",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "mama",
+          "translation": "mãe",
+          "standardForm": "mother",
+          "acceptedForms": [
+            "mama",
+            "mom",
+            "mother"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "had",
+          "translation": "tinha",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "her",
+          "translation": "seus",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "issues",
+          "translation": "problemas",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "but",
+          "translation": "mas",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "miss",
+          "translation": "sinto falta",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "her",
+          "translation": "dela",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "anyway",
+          "translation": "de qualquer forma",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/008.mp3",
+      "startSeconds": 39.6,
+      "endSeconds": 42.32
+    },
+    {
+      "id": "009",
+      "order": 9,
+      "text": "Oh, babydoll (ooh-ooh-ooh)",
+      "translation": "Oh, boneca (u-u-u)",
+      "words": [
+        {
+          "text": "Oh",
+          "translation": "oh",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "babydoll",
+          "translation": "boneca",
+          "standardForm": "baby doll",
+          "acceptedForms": [
+            "babydoll",
+            "baby doll"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ooh",
+          "translation": "interjeição",
+          "requiredForRecognition": false,
+          "standardForm": "ooh",
+          "acceptedForms": [
+            "ooh",
+            "oh",
+            "ooh-ooh"
+          ]
+        },
+        {
+          "text": "ooh",
+          "translation": "interjeição",
+          "requiredForRecognition": false,
+          "standardForm": "ooh",
+          "acceptedForms": [
+            "ooh",
+            "oh",
+            "ooh-ooh"
+          ]
+        },
+        {
+          "text": "ooh",
+          "translation": "interjeição",
+          "requiredForRecognition": false,
+          "standardForm": "ooh",
+          "acceptedForms": [
+            "ooh",
+            "oh",
+            "ooh-ooh"
+          ]
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/009.mp3",
+      "startSeconds": 42.32,
+      "endSeconds": 45.16
+    },
+    {
+      "id": "010",
+      "order": 10,
+      "text": "Please don't call me for the wrong reasons",
+      "translation": "Por favor, não me ligue pelos motivos errados",
+      "words": [
+        {
+          "text": "Please",
+          "translation": "por favor",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "don't",
+          "translation": "não",
+          "standardForm": "do not",
+          "acceptedForms": [
+            "don't",
+            "do not"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "call",
+          "translation": "ligue",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "for",
+          "translation": "por",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "os",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "wrong",
+          "translation": "errados",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "reasons",
+          "translation": "motivos",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/010.mp3",
+      "startSeconds": 45.72,
+      "endSeconds": 48.46
+    },
+    {
+      "id": "011",
+      "order": 11,
+      "text": "We both know exactly what I'm thinkin'",
+      "translation": "Nós dois sabemos exatamente o que estou pensando",
+      "words": [
+        {
+          "text": "We",
+          "translation": "nós",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "both",
+          "translation": "dois",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "know",
+          "translation": "sabemos",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "exactly",
+          "translation": "exatamente",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "what",
+          "translation": "o que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I'm",
+          "translation": "eu estou",
+          "standardForm": "I am",
+          "acceptedForms": [
+            "I'm",
+            "I am"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "thinkin'",
+          "translation": "pensando",
+          "standardForm": "thinking",
+          "acceptedForms": [
+            "thinkin'",
+            "thinkin",
+            "thinking"
+          ],
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/011.mp3",
+      "startSeconds": 48.46,
+      "endSeconds": 51.64
+    },
+    {
+      "id": "012",
+      "order": 12,
+      "text": "Weeks pass and I never grow tired",
+      "translation": "Semanas se passam e eu nunca me canso",
+      "words": [
+        {
+          "text": "Weeks",
+          "translation": "semanas",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pass",
+          "translation": "passam",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "and",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "grow",
+          "translation": "fico",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "tired",
+          "translation": "cansado",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/012.mp3",
+      "startSeconds": 51.64,
+      "endSeconds": 53.98
+    },
+    {
+      "id": "013",
+      "order": 13,
+      "text": "'Cause I never said never and I barely ever lie",
+      "translation": "Porque eu nunca digo nunca e quase nunca minto",
+      "words": [
+        {
+          "text": "'Cause",
+          "translation": "porque",
+          "standardForm": "because",
+          "acceptedForms": [
+            "'cause",
+            "cause",
+            "because"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "said",
+          "translation": "disse",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "and",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "barely",
+          "translation": "mal",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ever",
+          "translation": "alguma vez",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "lie",
+          "translation": "minto",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/013.mp3",
+      "startSeconds": 53.98,
+      "endSeconds": 56.82
+    },
+    {
+      "id": "014",
+      "order": 14,
+      "text": "I'm on the road to an original place in outer space",
+      "translation": "Estou na estrada a caminho de um lugar original no espaço sideral",
+      "words": [
+        {
+          "text": "I'm",
+          "translation": "eu estou",
+          "standardForm": "I am",
+          "acceptedForms": [
+            "I'm",
+            "I am"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "road",
+          "translation": "estrada",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "a caminho de",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "an",
+          "translation": "um",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "original",
+          "translation": "original",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "place",
+          "translation": "lugar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "in",
+          "translation": "no",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "outer",
+          "translation": "sideral",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "space",
+          "translation": "espaço",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/014.mp3",
+      "startSeconds": 56.82,
+      "endSeconds": 60.46
+    },
+    {
+      "id": "015",
+      "order": 15,
+      "text": "I didn't make it up, but you can't find it on a phone or a globe",
+      "translation": "Não fui eu que inventei, mas você não pode achar num celular ou num globo",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "didn't",
+          "translation": "não",
+          "standardForm": "did not",
+          "acceptedForms": [
+            "didn't",
+            "did not"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "make",
+          "translation": "inventar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "partícula de inventar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "but",
+          "translation": "mas",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "you",
+          "translation": "você",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "can't",
+          "translation": "não pode",
+          "standardForm": "cannot",
+          "acceptedForms": [
+            "can't",
+            "cannot",
+            "can not"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "find",
+          "translation": "achar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "a",
+          "translation": "um",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "phone",
+          "translation": "celular",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "or",
+          "translation": "ou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "a",
+          "translation": "um",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "globe",
+          "translation": "globo",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/015.mp3",
+      "startSeconds": 60.46,
+      "endSeconds": 64.8
+    },
+    {
+      "id": "016",
+      "order": 16,
+      "text": "And I can take you with me if you really wanna go",
+      "translation": "E posso te levar comigo se você realmente quiser ir",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "can",
+          "translation": "posso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "take",
+          "translation": "levar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "you",
+          "translation": "você",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "with",
+          "translation": "com",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "comigo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "if",
+          "translation": "se",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "you",
+          "translation": "você",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "really",
+          "translation": "comigo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "wanna",
+          "translation": "quer",
+          "standardForm": "want to",
+          "acceptedForms": [
+            "wanna",
+            "want to"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "go",
+          "translation": "ir",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/016.mp3",
+      "startSeconds": 64.8,
+      "endSeconds": 67.96
+    },
+    {
+      "id": "017",
+      "order": 17,
+      "text": "Oh, babydoll, I can't move on",
+      "translation": "Oh, boneca, eu não consigo seguir em frente",
+      "words": [
+        {
+          "text": "Oh",
+          "translation": "oh",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "babydoll",
+          "translation": "boneca",
+          "standardForm": "baby doll",
+          "acceptedForms": [
+            "babydoll",
+            "baby doll"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "can't",
+          "translation": "não consigo",
+          "standardForm": "cannot",
+          "acceptedForms": [
+            "can't",
+            "cannot",
+            "can not"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "move",
+          "translation": "seguir",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em frente",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/017.mp3",
+      "startSeconds": 69.46,
+      "endSeconds": 73.26
+    },
+    {
+      "id": "018",
+      "order": 18,
+      "text": "And I can't move on, babydoll",
+      "translation": "E eu não consigo seguir em frente, boneca",
+      "words": [
+        {
+          "text": "And",
+          "translation": "E",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "can't",
+          "translation": "não consigo",
+          "standardForm": "cannot",
+          "acceptedForms": [
+            "can't",
+            "cannot",
+            "can not"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "move",
+          "translation": "seguir",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em frente",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "babydoll",
+          "translation": "boneca",
+          "standardForm": "baby doll",
+          "acceptedForms": [
+            "babydoll",
+            "baby doll"
+          ],
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/018.mp3",
+      "startSeconds": 73.26,
+      "endSeconds": 76.14
+    },
+    {
+      "id": "019",
+      "order": 19,
+      "text": "Waitin' on calls, flippin' through stations",
+      "translation": "Esperando ligações, pulando de estação em estação",
+      "words": [
+        {
+          "text": "Waitin'",
+          "translation": "esperando",
+          "standardForm": "waiting",
+          "acceptedForms": [
+            "waitin'",
+            "waitin",
+            "waiting"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "por",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "calls",
+          "translation": "ligações",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "flippin'",
+          "translation": "alternando",
+          "standardForm": "flipping",
+          "acceptedForms": [
+            "flippin'",
+            "flippin",
+            "flipping"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "through",
+          "translation": "entre",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "stations",
+          "translation": "estações",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/019.mp3",
+      "startSeconds": 76.14,
+      "endSeconds": 79.08
+    },
+    {
+      "id": "020",
+      "order": 20,
+      "text": "I'm outclassed and it's outrageous (ooh)",
+      "translation": "Eu fui superado e isso é revoltante (uh)",
+      "words": [
+        {
+          "text": "I'm",
+          "translation": "eu fui",
+          "standardForm": "I am",
+          "acceptedForms": [
+            "I'm",
+            "I am"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "outclassed",
+          "translation": "superado",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "and",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it's",
+          "translation": "isso é",
+          "standardForm": "it is",
+          "acceptedForms": [
+            "it's",
+            "it is"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "outrageous",
+          "translation": "revoltante",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ooh",
+          "translation": "interjeição",
+          "requiredForRecognition": false,
+          "standardForm": "ooh",
+          "acceptedForms": [
+            "ooh",
+            "oh",
+            "ooh-ooh"
+          ]
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/020.mp3",
+      "startSeconds": 79.08,
+      "endSeconds": 81.9
+    },
+    {
+      "id": "021",
+      "order": 21,
+      "text": "And I'll take it all, babydoll",
+      "translation": "E vou pegar tudo para mim, boneca",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I'll",
+          "translation": "eu vou",
+          "standardForm": "I will",
+          "acceptedForms": [
+            "I'll",
+            "I will"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "take",
+          "translation": "pegar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "all",
+          "translation": "tudo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "babydoll",
+          "translation": "boneca",
+          "standardForm": "baby doll",
+          "acceptedForms": [
+            "babydoll",
+            "baby doll"
+          ],
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/021.mp3",
+      "startSeconds": 84.58,
+      "endSeconds": 87.54
+    },
+    {
+      "id": "022",
+      "order": 22,
+      "text": "Whatever's been weighin' you down",
+      "translation": "O que quer que esteja pesando em você",
+      "words": [
+        {
+          "text": "Whatever's",
+          "translation": "o que quer que",
+          "standardForm": "whatever is",
+          "acceptedForms": [
+            "Whatever's",
+            "whatever is"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "been",
+          "translation": "esteja",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "weighin'",
+          "translation": "pesando",
+          "standardForm": "weighing",
+          "acceptedForms": [
+            "weighin'",
+            "weighin",
+            "weighing"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "you",
+          "translation": "você",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "down",
+          "translation": "para baixo",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/babydoll/phrases/022.mp3",
+      "startSeconds": 87.54,
+      "endSeconds": 90.9
+    }
+  ],
+  "wordRecognitionFormat": {
+    "standardForm": "Forma padronizada da palavra ou expressão.",
+    "acceptedForms": "Lista de grafias ou formas alternativas válidas para reconhecimento.",
+    "requiredForRecognition": "Indica se a palavra deve ser exigida na avaliação; vocalizações podem usar false."
+  }
+}
