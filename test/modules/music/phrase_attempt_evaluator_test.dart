@@ -204,6 +204,55 @@ void main() {
     },
   );
 
+  test('optional repeated words do not remove required occurrences', () {
+    const Phrase repeatedWords = Phrase(
+      id: 'repeated-words',
+      order: 1,
+      original: 'Never say never (never, never, never)',
+      translation: '',
+      words: <PhraseWord>[
+        PhraseWord(original: 'Never', translation: ''),
+        PhraseWord(original: 'say', translation: ''),
+        PhraseWord(original: 'never', translation: ''),
+        PhraseWord(
+          original: 'never',
+          requiredForRecognition: false,
+          translation: '',
+        ),
+        PhraseWord(
+          original: 'never',
+          requiredForRecognition: false,
+          translation: '',
+        ),
+        PhraseWord(
+          original: 'never',
+          requiredForRecognition: false,
+          translation: '',
+        ),
+      ],
+      audioAssetPath: '',
+    );
+
+    for (final String transcript in <String>[
+      'Never say never',
+      'Never say never never never never',
+    ]) {
+      final PhraseAttemptResult result = evaluator.evaluate(
+        phrase: repeatedWords,
+        transcript: transcript,
+      );
+
+      expect(result.isCorrect, isTrue, reason: transcript);
+      expect(result.words[0].status, PhraseWordStatus.correct);
+      expect(result.words[1].status, PhraseWordStatus.correct);
+      expect(result.words[2].status, PhraseWordStatus.correct);
+      expect(
+        result.words.skip(3).map((PhraseWordEvaluation word) => word.status),
+        everyElement(PhraseWordStatus.optional),
+      );
+    }
+  });
+
   test('still requires all non-optional words', () {
     const Phrase phraseWithOptionalVocalization = Phrase(
       id: 'required-words',

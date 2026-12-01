@@ -9,6 +9,16 @@
       "audioPath": "assets/songs/babydoll/audio.mp3",
       "songPath": "assets/songs/babydoll/song.json",
       "durationSeconds": 98.168
+    },
+    {
+      "id": "never_say_never",
+      "title": "Never Say Never",
+      "artist": "Justin Bieber feat. Jaden Smith",
+      "language": "en",
+      "coverPath": "assets/songs/never_say_never/cover.png",
+      "audioPath": "assets/songs/never_say_never/audio.mp3",
+      "songPath": "assets/songs/never_say_never/song.json",
+      "durationSeconds": 229.032
     }
   ]
 }

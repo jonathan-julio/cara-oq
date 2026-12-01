@@ -7,6 +7,14 @@
       "cover": "assets/songs/babydoll/cover.png",
       "audio": "assets/songs/babydoll/audio.mp3",
       "metadata": "assets/songs/babydoll/song.json"
+    },
+    {
+      "id": "never_say_never",
+      "title": "Never Say Never",
+      "artist": "Justin Bieber feat. Jaden Smith",
+      "cover": "assets/songs/never_say_never/cover.png",
+      "audio": "assets/songs/never_say_never/audio.mp3",
+      "metadata": "assets/songs/never_say_never/song.json"
     }
   ]
 }

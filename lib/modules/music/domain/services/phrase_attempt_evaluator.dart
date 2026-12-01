@@ -124,6 +124,7 @@ class WordAlignmentPhraseAttemptEvaluator implements PhraseAttemptEvaluator {
     final List<String> recognized = _removeOptionalForms(
       recognizedBeforeOptional,
       optionalForms,
+      _requiredTokenBudget(expected),
     );
     final int expectedLength = expected.length;
     final int recognizedLength = recognized.length;
@@ -317,6 +318,33 @@ class WordAlignmentPhraseAttemptEvaluator implements PhraseAttemptEvaluator {
     return unique.values.toList(growable: false);
   }
 
+  static Map<String, int> _requiredTokenBudget(List<_ExpectedWord> expected) {
+    final Map<String, int> budget = <String, int>{};
+    for (final _ExpectedWord word in expected) {
+      final Map<String, int> wordBudget = <String, int>{};
+      for (final List<String> alternative in word.alternatives) {
+        final Map<String, int> counts = <String, int>{};
+        for (final String token in alternative) {
+          counts.update(token, (int count) => count + 1, ifAbsent: () => 1);
+        }
+        for (final MapEntry<String, int> entry in counts.entries) {
+          final int current = wordBudget[entry.key] ?? 0;
+          if (entry.value > current) {
+            wordBudget[entry.key] = entry.value;
+          }
+        }
+      }
+      for (final MapEntry<String, int> entry in wordBudget.entries) {
+        budget.update(
+          entry.key,
+          (int count) => count + entry.value,
+          ifAbsent: () => entry.value,
+        );
+      }
+    }
+    return budget;
+  }
+
   static bool _matchesAt(
     List<String> recognized,
     int start,
@@ -336,6 +364,7 @@ class WordAlignmentPhraseAttemptEvaluator implements PhraseAttemptEvaluator {
   static List<String> _removeOptionalForms(
     List<String> recognized,
     List<List<String>> optionalForms,
+    Map<String, int> requiredTokenBudget,
   ) {
     final List<List<String>> forms = _uniqueForms(optionalForms)
       ..sort(
@@ -343,6 +372,17 @@ class WordAlignmentPhraseAttemptEvaluator implements PhraseAttemptEvaluator {
             second.length.compareTo(first.length),
       );
     final List<String> filtered = <String>[];
+    final Map<String, int> retainedRequiredTokens = <String, int>{};
+
+    void retainToken(String token) {
+      filtered.add(token);
+      retainedRequiredTokens.update(
+        token,
+        (int count) => count + 1,
+        ifAbsent: () => 1,
+      );
+    }
+
     for (int index = 0; index < recognized.length;) {
       List<String>? matchedForm;
       for (final List<String> form in forms) {
@@ -352,9 +392,19 @@ class WordAlignmentPhraseAttemptEvaluator implements PhraseAttemptEvaluator {
         }
       }
       if (matchedForm == null) {
-        filtered.add(recognized[index]);
+        retainToken(recognized[index]);
         index++;
       } else {
+        final bool neededForRequiredWord = matchedForm.any(
+          (String token) =>
+              (retainedRequiredTokens[token] ?? 0) <
+              (requiredTokenBudget[token] ?? 0),
+        );
+        if (neededForRequiredWord) {
+          for (final String token in matchedForm) {
+            retainToken(token);
+          }
+        }
         index += matchedForm.length;
       }
     }

@@ -5,7 +5,6 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../../../../core/constants/app_colors.dart';
-import '../../../../core/widgets/app_bottom_navigation_bar.dart';
 import '../../domain/entities/phrase.dart';
 import '../../domain/entities/recognition_difficulty.dart';
 import '../../domain/services/phrase_attempt_evaluator.dart';
@@ -17,7 +16,6 @@ class LearningPage extends GetView<LearningController> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      bottomNavigationBar: const AppBottomNavigationBar(),
       appBar: AppBar(
         title: const Text('Aprendendo frase'),
         backgroundColor: AppColors.background,

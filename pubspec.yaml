@@ -63,6 +63,8 @@ flutter:
     - assets/songs/
     - assets/songs/babydoll/
     - assets/songs/babydoll/phrases/
+    - assets/songs/never_say_never/
+    - assets/songs/never_say_never/phrases/
 
   # To add assets to your application, add an assets section, like this:
   # assets:

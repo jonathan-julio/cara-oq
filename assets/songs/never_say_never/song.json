@@ -1,0 +1,3993 @@
+{
+  "id": "never_say_never",
+  "title": "Never Say Never",
+  "artist": "Justin Bieber feat. Jaden Smith",
+  "language": "en",
+  "coverPath": "assets/songs/never_say_never/cover.png",
+  "audioPath": "assets/songs/never_say_never/audio.mp3",
+  "songPath": "assets/songs/never_say_never/song.json",
+  "durationSeconds": 229.032,
+  "phrases": [
+    {
+      "id": "001",
+      "order": 1,
+      "text": "Never say never (never, never, never)",
+      "translation": "Nunca diga nunca (nunca, nunca, nunca)",
+      "words": [
+        {
+          "text": "Never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/001.mp3",
+      "startSeconds": 0.56,
+      "endSeconds": 3.034
+    },
+    {
+      "id": "002",
+      "order": 2,
+      "text": "(Pick it up, pick-pick-pick it up, pick it up, pick-pick-pick it up)",
+      "translation": "(Levante, le-le-levante, levante, le-le-levante)",
+      "words": [
+        {
+          "text": "Pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick-pick-pick",
+          "translation": "le-le-levantar",
+          "standardForm": "pick",
+          "acceptedForms": [
+            "pick-pick-pick",
+            "pick",
+            "pick pick pick"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "pick-pick-pick",
+          "translation": "le-le-levantar",
+          "standardForm": "pick",
+          "acceptedForms": [
+            "pick-pick-pick",
+            "pick",
+            "pick pick pick"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/002.mp3",
+      "startSeconds": 3.034,
+      "endSeconds": 5.508
+    },
+    {
+      "id": "003",
+      "order": 3,
+      "text": "Yeah, yeah, never, ever, ever, ever, ever",
+      "translation": "Sim, sim, nunca, nunca, nunca, nunca, nunca, nunca",
+      "words": [
+        {
+          "text": "Yeah",
+          "translation": "sim",
+          "standardForm": "yeah",
+          "acceptedForms": [
+            "Yeah",
+            "yeah",
+            "yea",
+            "yeh"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "yeah",
+          "translation": "sim",
+          "standardForm": "yeah",
+          "acceptedForms": [
+            "yeah",
+            "yea",
+            "yeh"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ever",
+          "translation": "alguma vez",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ever",
+          "translation": "alguma vez",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ever",
+          "translation": "alguma vez",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ever",
+          "translation": "alguma vez",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/003.mp3",
+      "startSeconds": 5.508,
+      "endSeconds": 7.983
+    },
+    {
+      "id": "004",
+      "order": 4,
+      "text": "(Pick it up, pick-pick-pick it up, pick it up, pick-pick-pick it up)",
+      "translation": "(Levante, le-le-levante, levante, le-le-levante)",
+      "words": [
+        {
+          "text": "Pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick-pick-pick",
+          "translation": "le-le-levantar",
+          "standardForm": "pick",
+          "acceptedForms": [
+            "pick-pick-pick",
+            "pick",
+            "pick pick pick"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "pick-pick-pick",
+          "translation": "le-le-levantar",
+          "standardForm": "pick",
+          "acceptedForms": [
+            "pick-pick-pick",
+            "pick",
+            "pick pick pick"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/004.mp3",
+      "startSeconds": 7.983,
+      "endSeconds": 12.931
+    },
+    {
+      "id": "005",
+      "order": 5,
+      "text": "See, I never thought that I could walk through fire",
+      "translation": "Veja, eu nunca pensei que poderia andar através do fogo",
+      "words": [
+        {
+          "text": "See",
+          "translation": "veja",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "thought",
+          "translation": "pensei",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "that",
+          "translation": "que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "could",
+          "translation": "poderia",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "walk",
+          "translation": "andar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "through",
+          "translation": "através de",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "fire",
+          "translation": "fogo",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/005.mp3",
+      "startSeconds": 12.931,
+      "endSeconds": 17.88
+    },
+    {
+      "id": "006",
+      "order": 6,
+      "text": "I never thought that I could take the burn",
+      "translation": "Eu nunca pensei que poderia aguentar a queimadura",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "thought",
+          "translation": "pensei",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "that",
+          "translation": "que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "could",
+          "translation": "poderia",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "take",
+          "translation": "aguentar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "burn",
+          "translation": "queimadura",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/006.mp3",
+      "startSeconds": 17.88,
+      "endSeconds": 22.828
+    },
+    {
+      "id": "007",
+      "order": 7,
+      "text": "I never had the strength to take it higher",
+      "translation": "Eu nunca tive forças para ir mais longe",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "had",
+          "translation": "tinha",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "strength",
+          "translation": "força",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "take",
+          "translation": "levar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "higher",
+          "translation": "mais longe",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/007.mp3",
+      "startSeconds": 22.828,
+      "endSeconds": 27.776
+    },
+    {
+      "id": "008",
+      "order": 8,
+      "text": "Until I reached the point of no return",
+      "translation": "Até chegar a um ponto sem retorno",
+      "words": [
+        {
+          "text": "Until",
+          "translation": "até",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "reached",
+          "translation": "alcancei",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "point",
+          "translation": "ponto",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "of",
+          "translation": "de",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "no",
+          "translation": "sem",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "return",
+          "translation": "retorno",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/008.mp3",
+      "startSeconds": 27.776,
+      "endSeconds": 32.725
+    },
+    {
+      "id": "009",
+      "order": 9,
+      "text": "And there's just no turning back",
+      "translation": "E não tem jeito de voltar atrás",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "there's",
+          "translation": "há/existe",
+          "standardForm": "there is",
+          "acceptedForms": [
+            "there's",
+            "there is",
+            "theres"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "just",
+          "translation": "apenas",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "no",
+          "translation": "não há",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "turning",
+          "translation": "voltando",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "back",
+          "translation": "atrás",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/009.mp3",
+      "startSeconds": 32.725,
+      "endSeconds": 35.199
+    },
+    {
+      "id": "010",
+      "order": 10,
+      "text": "When your heart's under attack",
+      "translation": "Quando o seu coração está sob ataque",
+      "words": [
+        {
+          "text": "When",
+          "translation": "quando",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "your",
+          "translation": "seu/sua",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "heart's",
+          "translation": "coração está",
+          "standardForm": "heart is",
+          "acceptedForms": [
+            "heart's",
+            "heart is",
+            "hearts"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "under",
+          "translation": "sob",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "attack",
+          "translation": "ataque",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/010.mp3",
+      "startSeconds": 35.199,
+      "endSeconds": 37.673
+    },
+    {
+      "id": "011",
+      "order": 11,
+      "text": "Gonna give everything I have",
+      "translation": "Vou dar tudo o que tenho",
+      "words": [
+        {
+          "text": "Gonna",
+          "translation": "vou",
+          "standardForm": "going to",
+          "acceptedForms": [
+            "Gonna",
+            "gonna",
+            "going to"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "give",
+          "translation": "dar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "everything",
+          "translation": "tudo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "have",
+          "translation": "ter",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/011.mp3",
+      "startSeconds": 37.673,
+      "endSeconds": 40.148
+    },
+    {
+      "id": "012",
+      "order": 12,
+      "text": "It's my destiny",
+      "translation": "É o meu destino",
+      "words": [
+        {
+          "text": "It's",
+          "translation": "é",
+          "standardForm": "it is",
+          "acceptedForms": [
+            "It's",
+            "it's",
+            "it is",
+            "its"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "my",
+          "translation": "meu/minha",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "destiny",
+          "translation": "destino",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/012.mp3",
+      "startSeconds": 40.148,
+      "endSeconds": 42.622
+    },
+    {
+      "id": "013",
+      "order": 13,
+      "text": "I will never say never, I will fight",
+      "translation": "Eu nunca vou dizer nunca, eu vou lutar",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "fight",
+          "translation": "lutar",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/013.mp3",
+      "startSeconds": 42.622,
+      "endSeconds": 47.57
+    },
+    {
+      "id": "014",
+      "order": 14,
+      "text": "I will fight till forever, to make it right",
+      "translation": "Eu vou lutar para sempre para fazer o certo",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "fight",
+          "translation": "lutar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "till",
+          "translation": "até",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "forever",
+          "translation": "para sempre",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "make",
+          "translation": "fazer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "right",
+          "translation": "certo",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/014.mp3",
+      "startSeconds": 47.57,
+      "endSeconds": 52.519
+    },
+    {
+      "id": "015",
+      "order": 15,
+      "text": "Whenever you knock me down, I will not stay on the ground",
+      "translation": "Sempre que você me derrubar, eu não vou ficar no chão",
+      "words": [
+        {
+          "text": "Whenever",
+          "translation": "sempre que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "you",
+          "translation": "você",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "knock",
+          "translation": "derrubar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "down",
+          "translation": "para baixo (com knock: derrubar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "not",
+          "translation": "não",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "stay",
+          "translation": "ficar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ground",
+          "translation": "chão",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/015.mp3",
+      "startSeconds": 52.519,
+      "endSeconds": 57.467
+    },
+    {
+      "id": "016",
+      "order": 16,
+      "text": "Pick it up, pick it up, pick it up, pick it up, up, up",
+      "translation": "Vou levantar, vou levantar, vou levantar, vou levantar, levantar, levantar",
+      "words": [
+        {
+          "text": "Pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/016.mp3",
+      "startSeconds": 57.467,
+      "endSeconds": 61.179
+    },
+    {
+      "id": "017",
+      "order": 17,
+      "text": "And never say never",
+      "translation": "E nunca dizer nunca",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/017.mp3",
+      "startSeconds": 61.179,
+      "endSeconds": 62.416
+    },
+    {
+      "id": "018",
+      "order": 18,
+      "text": "Ne-never say never",
+      "translation": "Nun-nunca diga nunca",
+      "words": [
+        {
+          "text": "Ne-never",
+          "translation": "nun-nunca",
+          "standardForm": "never",
+          "acceptedForms": [
+            "Ne-never",
+            "ne-never",
+            "never",
+            "ne never"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/018.mp3",
+      "startSeconds": 62.416,
+      "endSeconds": 64.89
+    },
+    {
+      "id": "019",
+      "order": 19,
+      "text": "Ne-never say never",
+      "translation": "Nun-nunca diga nunca",
+      "words": [
+        {
+          "text": "Ne-never",
+          "translation": "nun-nunca",
+          "standardForm": "never",
+          "acceptedForms": [
+            "Ne-never",
+            "ne-never",
+            "never",
+            "ne never"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/019.mp3",
+      "startSeconds": 64.89,
+      "endSeconds": 67.364
+    },
+    {
+      "id": "020",
+      "order": 20,
+      "text": "Ne-never say never",
+      "translation": "Nun-nunca diga nunca",
+      "words": [
+        {
+          "text": "Ne-never",
+          "translation": "nun-nunca",
+          "standardForm": "never",
+          "acceptedForms": [
+            "Ne-never",
+            "ne-never",
+            "never",
+            "ne never"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/020.mp3",
+      "startSeconds": 67.364,
+      "endSeconds": 69.838
+    },
+    {
+      "id": "021",
+      "order": 21,
+      "text": "(Never say it, never, never say it)",
+      "translation": "(Nunca diga isso, nunca, nunca diga isso)",
+      "words": [
+        {
+          "text": "Never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/021.mp3",
+      "startSeconds": 69.838,
+      "endSeconds": 72.313
+    },
+    {
+      "id": "022",
+      "order": 22,
+      "text": "I never thought that I could feel this power",
+      "translation": "Eu nunca pensei que poderia sentir esse poder",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "thought",
+          "translation": "pensei",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "that",
+          "translation": "que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "could",
+          "translation": "poderia",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "feel",
+          "translation": "sentir",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "this",
+          "translation": "este/esta",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "power",
+          "translation": "poder",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/022.mp3",
+      "startSeconds": 72.313,
+      "endSeconds": 77.261
+    },
+    {
+      "id": "023",
+      "order": 23,
+      "text": "I never thought that I could feel this free",
+      "translation": "Eu nunca pensei que pudesse sentir essa liberdade",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "thought",
+          "translation": "pensei",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "that",
+          "translation": "que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "could",
+          "translation": "poderia",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "feel",
+          "translation": "sentir",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "this",
+          "translation": "este/esta",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "free",
+          "translation": "livre",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/023.mp3",
+      "startSeconds": 77.261,
+      "endSeconds": 82.209
+    },
+    {
+      "id": "024",
+      "order": 24,
+      "text": "I'm strong enough to climb the highest tower",
+      "translation": "Eu sou forte o suficiente para subir a torre mais alta",
+      "words": [
+        {
+          "text": "I'm",
+          "translation": "eu sou/estou",
+          "standardForm": "I am",
+          "acceptedForms": [
+            "I'm",
+            "i'm",
+            "I am",
+            "im"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "strong",
+          "translation": "forte",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "enough",
+          "translation": "suficiente",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "climb",
+          "translation": "subir",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "highest",
+          "translation": "mais alta",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "tower",
+          "translation": "torre",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/024.mp3",
+      "startSeconds": 82.209,
+      "endSeconds": 87.158
+    },
+    {
+      "id": "025",
+      "order": 25,
+      "text": "And I'm fast enough to run across the sea, oh",
+      "translation": "E eu sou rápido o suficiente para correr sobre o mar, oh",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I'm",
+          "translation": "eu sou/estou",
+          "standardForm": "I am",
+          "acceptedForms": [
+            "I'm",
+            "i'm",
+            "I am",
+            "im"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "fast",
+          "translation": "rápido",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "enough",
+          "translation": "suficiente",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "run",
+          "translation": "correr",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "across",
+          "translation": "através de",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "sea",
+          "translation": "mar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "oh",
+          "translation": "interjeição",
+          "standardForm": "oh",
+          "acceptedForms": [
+            "oh",
+            "ooh"
+          ],
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/025.mp3",
+      "startSeconds": 87.158,
+      "endSeconds": 92.106
+    },
+    {
+      "id": "026",
+      "order": 26,
+      "text": "'Cause there's just no turning back (oh, no)",
+      "translation": "Porque não tem jeito de voltar atrás (oh, não)",
+      "words": [
+        {
+          "text": "'Cause",
+          "translation": "porque",
+          "standardForm": "because",
+          "acceptedForms": [
+            "'Cause",
+            "'cause",
+            "cause",
+            "because"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "there's",
+          "translation": "há/existe",
+          "standardForm": "there is",
+          "acceptedForms": [
+            "there's",
+            "there is",
+            "theres"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "just",
+          "translation": "apenas",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "no",
+          "translation": "não há",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "turning",
+          "translation": "voltando",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "back",
+          "translation": "atrás",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "oh",
+          "translation": "interjeição",
+          "standardForm": "oh",
+          "acceptedForms": [
+            "oh",
+            "ooh"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "no",
+          "translation": "não",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/026.mp3",
+      "startSeconds": 92.106,
+      "endSeconds": 94.581
+    },
+    {
+      "id": "027",
+      "order": 27,
+      "text": "When your heart's under attack (oh, no)",
+      "translation": "Quando o seu coração está sob ataque (oh, não)",
+      "words": [
+        {
+          "text": "When",
+          "translation": "quando",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "your",
+          "translation": "seu/sua",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "heart's",
+          "translation": "coração está",
+          "standardForm": "heart is",
+          "acceptedForms": [
+            "heart's",
+            "heart is",
+            "hearts"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "under",
+          "translation": "sob",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "attack",
+          "translation": "ataque",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "oh",
+          "translation": "interjeição",
+          "standardForm": "oh",
+          "acceptedForms": [
+            "oh",
+            "ooh"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "no",
+          "translation": "não",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/027.mp3",
+      "startSeconds": 94.581,
+      "endSeconds": 97.055
+    },
+    {
+      "id": "028",
+      "order": 28,
+      "text": "Gonna give everything I have",
+      "translation": "Vou dar tudo o que tenho",
+      "words": [
+        {
+          "text": "Gonna",
+          "translation": "vou",
+          "standardForm": "going to",
+          "acceptedForms": [
+            "Gonna",
+            "gonna",
+            "going to"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "give",
+          "translation": "dar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "everything",
+          "translation": "tudo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "have",
+          "translation": "ter",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/028.mp3",
+      "startSeconds": 97.055,
+      "endSeconds": 99.529
+    },
+    {
+      "id": "029",
+      "order": 29,
+      "text": "'Cause this is my destiny",
+      "translation": "Porque esse é o meu destino",
+      "words": [
+        {
+          "text": "'Cause",
+          "translation": "porque",
+          "standardForm": "because",
+          "acceptedForms": [
+            "'Cause",
+            "'cause",
+            "cause",
+            "because"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "this",
+          "translation": "este/esta",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "is",
+          "translation": "é/está",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "my",
+          "translation": "meu/minha",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "destiny",
+          "translation": "destino",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/029.mp3",
+      "startSeconds": 99.529,
+      "endSeconds": 102.003
+    },
+    {
+      "id": "030",
+      "order": 30,
+      "text": "I will never say never, I will fight (never say never)",
+      "translation": "Eu nunca vou dizer nunca, eu vou lutar (nunca dizer nunca)",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "fight",
+          "translation": "lutar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/030.mp3",
+      "startSeconds": 102.003,
+      "endSeconds": 106.952
+    },
+    {
+      "id": "031",
+      "order": 31,
+      "text": "I will fight till forever, to make it right",
+      "translation": "Eu vou lutar para sempre para fazer o certo",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "fight",
+          "translation": "lutar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "till",
+          "translation": "até",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "forever",
+          "translation": "para sempre",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "make",
+          "translation": "fazer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "right",
+          "translation": "certo",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/031.mp3",
+      "startSeconds": 106.952,
+      "endSeconds": 111.9
+    },
+    {
+      "id": "032",
+      "order": 32,
+      "text": "Whenever you knock me down, I will not stay on the ground",
+      "translation": "Sempre que você me derrubar, eu não vou ficar no chão",
+      "words": [
+        {
+          "text": "Whenever",
+          "translation": "sempre que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "you",
+          "translation": "você",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "knock",
+          "translation": "derrubar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "down",
+          "translation": "para baixo (com knock: derrubar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "not",
+          "translation": "não",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "stay",
+          "translation": "ficar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ground",
+          "translation": "chão",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/032.mp3",
+      "startSeconds": 111.9,
+      "endSeconds": 116.849
+    },
+    {
+      "id": "033",
+      "order": 33,
+      "text": "Pick it up, pick it up, pick it up, pick it up, up, up",
+      "translation": "Vou levantar, vou levantar, vou levantar, vou levantar, levantar, levantar",
+      "words": [
+        {
+          "text": "Pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/033.mp3",
+      "startSeconds": 116.849,
+      "endSeconds": 120.56
+    },
+    {
+      "id": "034",
+      "order": 34,
+      "text": "And never say never",
+      "translation": "E nunca dizer nunca",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/034.mp3",
+      "startSeconds": 120.56,
+      "endSeconds": 121.797
+    },
+    {
+      "id": "035",
+      "order": 35,
+      "text": "Here we go, guess who?",
+      "translation": "Aqui vamos nós, adivinha quem é?",
+      "words": [
+        {
+          "text": "Here",
+          "translation": "aqui",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "we",
+          "translation": "nós",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "go",
+          "translation": "ir",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "guess",
+          "translation": "adivinhe",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "who",
+          "translation": "quem",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/035.mp3",
+      "startSeconds": 121.797,
+      "endSeconds": 124.271
+    },
+    {
+      "id": "036",
+      "order": 36,
+      "text": "J Smith and JB, uh, huh",
+      "translation": "J Smith e JB, uh huh",
+      "words": [
+        {
+          "text": "J",
+          "translation": "J",
+          "standardForm": "J",
+          "acceptedForms": [
+            "J",
+            "j",
+            "jay"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "Smith",
+          "translation": "Smith",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "and",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "JB",
+          "translation": "JB",
+          "standardForm": "JB",
+          "acceptedForms": [
+            "JB",
+            "jb",
+            "J B",
+            "jay bee"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "uh",
+          "translation": "interjeição",
+          "standardForm": "uh",
+          "acceptedForms": [
+            "uh",
+            "ah",
+            "uhh"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "huh",
+          "translation": "interjeição",
+          "standardForm": "huh",
+          "acceptedForms": [
+            "huh",
+            "uh"
+          ],
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/036.mp3",
+      "startSeconds": 124.271,
+      "endSeconds": 126.746
+    },
+    {
+      "id": "037",
+      "order": 37,
+      "text": "I gotcha lil bro, I can handle them",
+      "translation": "Eu estou contigo, irmãozinho, eu posso lidar com eles",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "gotcha",
+          "translation": "estou contigo",
+          "standardForm": "got you",
+          "acceptedForms": [
+            "gotcha",
+            "got you"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "lil",
+          "translation": "pequeno",
+          "standardForm": "little",
+          "acceptedForms": [
+            "lil",
+            "little",
+            "li'l"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "bro",
+          "translation": "irmão",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "can",
+          "translation": "posso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "handle",
+          "translation": "lidar com",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "them",
+          "translation": "eles",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/037.mp3",
+      "startSeconds": 126.746,
+      "endSeconds": 129.22
+    },
+    {
+      "id": "038",
+      "order": 38,
+      "text": "Hold up, aight? I can handle them",
+      "translation": "Aguenta aí, beleza? Eu posso lidar com eles",
+      "words": [
+        {
+          "text": "Hold",
+          "translation": "esperar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "aí (com hold: espere aí)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "aight",
+          "translation": "beleza",
+          "standardForm": "all right",
+          "acceptedForms": [
+            "aight",
+            "all right",
+            "alright"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "can",
+          "translation": "posso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "handle",
+          "translation": "lidar com",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "them",
+          "translation": "eles",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/038.mp3",
+      "startSeconds": 129.22,
+      "endSeconds": 131.694
+    },
+    {
+      "id": "039",
+      "order": 39,
+      "text": "Now he's bigger than me, taller than me",
+      "translation": "Agora ele é maior do que eu, mais alto do que eu",
+      "words": [
+        {
+          "text": "Now",
+          "translation": "agora",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "he's",
+          "translation": "ele é",
+          "standardForm": "he is",
+          "acceptedForms": [
+            "he's",
+            "he is",
+            "hes"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "bigger",
+          "translation": "maior",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "than",
+          "translation": "do que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "taller",
+          "translation": "mais alto",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "than",
+          "translation": "do que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/039.mp3",
+      "startSeconds": 131.694,
+      "endSeconds": 134.168
+    },
+    {
+      "id": "040",
+      "order": 40,
+      "text": "And he's older than me and stronger than me",
+      "translation": "E ele é mais velho que eu e mais forte que eu",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "he's",
+          "translation": "ele é",
+          "standardForm": "he is",
+          "acceptedForms": [
+            "he's",
+            "he is",
+            "hes"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "older",
+          "translation": "mais velho",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "than",
+          "translation": "do que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "and",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "stronger",
+          "translation": "mais forte",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "than",
+          "translation": "do que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/040.mp3",
+      "startSeconds": 134.168,
+      "endSeconds": 136.642
+    },
+    {
+      "id": "041",
+      "order": 41,
+      "text": "And his arms a little bit longer than me",
+      "translation": "E tem os braços um pouco maiores que os meus",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "his",
+          "translation": "seus",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "arms",
+          "translation": "braços",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "a",
+          "translation": "um/uma",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "little",
+          "translation": "pequeno",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "bit",
+          "translation": "pouco",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "longer",
+          "translation": "mais longos",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "than",
+          "translation": "do que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/041.mp3",
+      "startSeconds": 136.642,
+      "endSeconds": 139.117
+    },
+    {
+      "id": "042",
+      "order": 42,
+      "text": "But he ain't on a JB song with me",
+      "translation": "Mas ele não está cantando com o JB como eu",
+      "words": [
+        {
+          "text": "But",
+          "translation": "mas",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "he",
+          "translation": "ele",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ain't",
+          "translation": "não está/não é",
+          "standardForm": "is not",
+          "acceptedForms": [
+            "ain't",
+            "is not",
+            "aint",
+            "isn't"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em / participando de",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "a",
+          "translation": "um/uma",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "JB",
+          "translation": "JB",
+          "standardForm": "JB",
+          "acceptedForms": [
+            "JB",
+            "jb",
+            "J B",
+            "jay bee"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "song",
+          "translation": "música",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "with",
+          "translation": "com",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/042.mp3",
+      "startSeconds": 139.117,
+      "endSeconds": 141.591
+    },
+    {
+      "id": "043",
+      "order": 43,
+      "text": "I be trying to chill, they be trying to sour the thrill",
+      "translation": "Eu tento ser frio, eles tentam ser o lado com a emoção",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "be",
+          "translation": "estar (uso habitual)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "trying",
+          "translation": "tentando",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "chill",
+          "translation": "relaxar / ficar tranquilo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "they",
+          "translation": "eles",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "be",
+          "translation": "estar (uso habitual)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "trying",
+          "translation": "tentando",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "sour",
+          "translation": "estragar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "thrill",
+          "translation": "emoção",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/043.mp3",
+      "startSeconds": 141.591,
+      "endSeconds": 144.065
+    },
+    {
+      "id": "044",
+      "order": 44,
+      "text": "No pun intended, was raised by the power of will",
+      "translation": "Sem trocadilhos, fui criado pela força de vontade",
+      "words": [
+        {
+          "text": "No",
+          "translation": "não",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pun",
+          "translation": "trocadilho",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "intended",
+          "translation": "intencional",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "was",
+          "translation": "fui",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "raised",
+          "translation": "criado",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "by",
+          "translation": "por",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "power",
+          "translation": "força",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "of",
+          "translation": "de",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vontade",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/044.mp3",
+      "startSeconds": 144.065,
+      "endSeconds": 146.539
+    },
+    {
+      "id": "045",
+      "order": 45,
+      "text": "Like Luke with the force, if push comes to shove",
+      "translation": "Como Luke com a força, quando o impulso empurra",
+      "words": [
+        {
+          "text": "Like",
+          "translation": "como",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "Luke",
+          "translation": "Luke",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "with",
+          "translation": "com",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "force",
+          "translation": "força",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "if",
+          "translation": "se",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "push",
+          "translation": "empurrão",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "comes",
+          "translation": "vem",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "shove",
+          "translation": "empurrão",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/045.mp3",
+      "startSeconds": 146.539,
+      "endSeconds": 149.014
+    },
+    {
+      "id": "046",
+      "order": 46,
+      "text": "Like Kobe in the 4th, ice water for blood, let's go",
+      "translation": "Como Kobe no 4º período, água gelada pro sangue, vamos lá",
+      "words": [
+        {
+          "text": "Like",
+          "translation": "como",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "Kobe",
+          "translation": "Kobe",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "in",
+          "translation": "em",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "4th",
+          "translation": "quarto",
+          "standardForm": "fourth",
+          "acceptedForms": [
+            "4th",
+            "fourth"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ice",
+          "translation": "gelo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "water",
+          "translation": "água",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "for",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "blood",
+          "translation": "sangue",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "let's",
+          "translation": "vamos",
+          "standardForm": "let us",
+          "acceptedForms": [
+            "let's",
+            "let us",
+            "lets"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "go",
+          "translation": "ir",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/046.mp3",
+      "startSeconds": 149.014,
+      "endSeconds": 151.488
+    },
+    {
+      "id": "047",
+      "order": 47,
+      "text": "I gotta be the best, and yes, we're the flyest",
+      "translation": "Eu tenho que ser o melhor, e, sim, somos os mais legais",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "gotta",
+          "translation": "tenho que",
+          "standardForm": "got to",
+          "acceptedForms": [
+            "gotta",
+            "got to",
+            "have got to"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "be",
+          "translation": "ser/estar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "best",
+          "translation": "melhor",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "and",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "yes",
+          "translation": "sim",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "we're",
+          "translation": "nós somos",
+          "standardForm": "we are",
+          "acceptedForms": [
+            "we're",
+            "we are",
+            "were"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "flyest",
+          "translation": "mais estilosos",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/047.mp3",
+      "startSeconds": 151.488,
+      "endSeconds": 153.962
+    },
+    {
+      "id": "048",
+      "order": 48,
+      "text": "Like David and Goliath, I conquered the giant",
+      "translation": "Assim como Davi e Golias, eu conquistei o gigante",
+      "words": [
+        {
+          "text": "Like",
+          "translation": "como",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "David",
+          "translation": "Davi",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "and",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "Goliath",
+          "translation": "Golias",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "conquered",
+          "translation": "conquistei",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "giant",
+          "translation": "gigante",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/048.mp3",
+      "startSeconds": 153.962,
+      "endSeconds": 156.436
+    },
+    {
+      "id": "049",
+      "order": 49,
+      "text": "So now I got the world in my hand",
+      "translation": "Então agora eu tenho o mundo na minha mão",
+      "words": [
+        {
+          "text": "So",
+          "translation": "então",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "now",
+          "translation": "agora",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "got",
+          "translation": "tenho",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "world",
+          "translation": "mundo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "in",
+          "translation": "em",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "my",
+          "translation": "meu/minha",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "hand",
+          "translation": "mão",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/049.mp3",
+      "startSeconds": 156.436,
+      "endSeconds": 158.911
+    },
+    {
+      "id": "050",
+      "order": 50,
+      "text": "I was born from two stars, so the Moon's where I land, I'm gone",
+      "translation": "Eu nasci de duas estrelas, então eu aterrissarei na Lua, fui",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "was",
+          "translation": "fui",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "born",
+          "translation": "nascido",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "from",
+          "translation": "de",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "two",
+          "translation": "dois",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "stars",
+          "translation": "estrelas",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "so",
+          "translation": "então",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "Moon's",
+          "translation": "Lua é",
+          "standardForm": "Moon is",
+          "acceptedForms": [
+            "Moon's",
+            "moon's",
+            "moon is",
+            "moons",
+            "Moon is"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "where",
+          "translation": "onde",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "land",
+          "translation": "aterrissar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I'm",
+          "translation": "eu sou/estou",
+          "standardForm": "I am",
+          "acceptedForms": [
+            "I'm",
+            "i'm",
+            "I am",
+            "im"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "gone",
+          "translation": "fui / indo embora",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/050.mp3",
+      "startSeconds": 158.911,
+      "endSeconds": 161.385
+    },
+    {
+      "id": "051",
+      "order": 51,
+      "text": "I will never say never, I will fight (never say it, never, never say it)",
+      "translation": "Eu nunca vou dizer nunca, eu vou lutar (nunca diga isso, nunca diga isso)",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "fight",
+          "translation": "lutar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/051.mp3",
+      "startSeconds": 161.385,
+      "endSeconds": 166.333
+    },
+    {
+      "id": "052",
+      "order": 52,
+      "text": "I will fight till forever, to make it right (okay, okay)",
+      "translation": "Eu vou lutar para sempre para fazer o certo (ok, ok)",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "fight",
+          "translation": "lutar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "till",
+          "translation": "até",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "forever",
+          "translation": "para sempre",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "make",
+          "translation": "fazer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "right",
+          "translation": "certo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "okay",
+          "translation": "ok",
+          "standardForm": "okay",
+          "acceptedForms": [
+            "okay",
+            "ok"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "okay",
+          "translation": "ok",
+          "standardForm": "okay",
+          "acceptedForms": [
+            "okay",
+            "ok"
+          ],
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/052.mp3",
+      "startSeconds": 166.333,
+      "endSeconds": 171.282
+    },
+    {
+      "id": "053",
+      "order": 53,
+      "text": "Whenever you knock me down, I will not stay on the ground",
+      "translation": "Sempre que você me derrubar, eu não vou ficar no chão",
+      "words": [
+        {
+          "text": "Whenever",
+          "translation": "sempre que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "you",
+          "translation": "você",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "knock",
+          "translation": "derrubar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "down",
+          "translation": "para baixo (com knock: derrubar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "not",
+          "translation": "não",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "stay",
+          "translation": "ficar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ground",
+          "translation": "chão",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/053.mp3",
+      "startSeconds": 171.282,
+      "endSeconds": 176.23
+    },
+    {
+      "id": "054",
+      "order": 54,
+      "text": "Pick it up, pick it up, pick it up, pick it up, up, up",
+      "translation": "Vou levantar, vou levantar, vou levantar, vou levantar, levantar, levantar",
+      "words": [
+        {
+          "text": "Pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/054.mp3",
+      "startSeconds": 176.23,
+      "endSeconds": 179.941
+    },
+    {
+      "id": "055",
+      "order": 55,
+      "text": "And never say never",
+      "translation": "E nunca dizer nunca",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/055.mp3",
+      "startSeconds": 179.941,
+      "endSeconds": 181.179
+    },
+    {
+      "id": "056",
+      "order": 56,
+      "text": "Never say never",
+      "translation": "Nunca diga nunca",
+      "words": [
+        {
+          "text": "Never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/056.mp3",
+      "startSeconds": 181.179,
+      "endSeconds": 183.653
+    },
+    {
+      "id": "057",
+      "order": 57,
+      "text": "I will never say never (never say it, never, never say it)",
+      "translation": "Eu nunca vou dizer nunca (nunca diga isso, nunca diga isso)",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/057.mp3",
+      "startSeconds": 183.653,
+      "endSeconds": 186.127
+    },
+    {
+      "id": "058",
+      "order": 58,
+      "text": "Never say never, oh",
+      "translation": "Nunca diga nunca, oh",
+      "words": [
+        {
+          "text": "Never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "oh",
+          "translation": "interjeição",
+          "standardForm": "oh",
+          "acceptedForms": [
+            "oh",
+            "ooh"
+          ],
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/058.mp3",
+      "startSeconds": 186.127,
+      "endSeconds": 188.601
+    },
+    {
+      "id": "059",
+      "order": 59,
+      "text": "I will fight to forever, to make it right (okay, okay)",
+      "translation": "Eu vou lutar para sempre, para fazer o certo (ok, ok)",
+      "words": [
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "fight",
+          "translation": "lutar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "forever",
+          "translation": "para sempre",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "to",
+          "translation": "para",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "make",
+          "translation": "fazer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "right",
+          "translation": "certo",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "okay",
+          "translation": "ok",
+          "standardForm": "okay",
+          "acceptedForms": [
+            "okay",
+            "ok"
+          ],
+          "requiredForRecognition": false
+        },
+        {
+          "text": "okay",
+          "translation": "ok",
+          "standardForm": "okay",
+          "acceptedForms": [
+            "okay",
+            "ok"
+          ],
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/059.mp3",
+      "startSeconds": 188.601,
+      "endSeconds": 191.075
+    },
+    {
+      "id": "060",
+      "order": 60,
+      "text": "Whenever you knock me down, I will not stay on the ground",
+      "translation": "Sempre que você me derrubar, eu não vou ficar no chão",
+      "words": [
+        {
+          "text": "Whenever",
+          "translation": "sempre que",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "you",
+          "translation": "você",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "knock",
+          "translation": "derrubar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "me",
+          "translation": "me/mim",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "down",
+          "translation": "para baixo (com knock: derrubar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "I",
+          "translation": "eu",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "will",
+          "translation": "vou",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "not",
+          "translation": "não",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "stay",
+          "translation": "ficar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "on",
+          "translation": "em",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "the",
+          "translation": "o/a",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "ground",
+          "translation": "chão",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/060.mp3",
+      "startSeconds": 191.075,
+      "endSeconds": 196.024
+    },
+    {
+      "id": "061",
+      "order": 61,
+      "text": "Pick it up, pick it up, pick it up, pick it up, up, up",
+      "translation": "Vou levantar, vou levantar, vou levantar, vou levantar, levantar, levantar",
+      "words": [
+        {
+          "text": "Pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "pick",
+          "translation": "levantar",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "up",
+          "translation": "para cima (com pick: levantar)",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/061.mp3",
+      "startSeconds": 196.024,
+      "endSeconds": 199.735
+    },
+    {
+      "id": "062",
+      "order": 62,
+      "text": "And never say never",
+      "translation": "E nunca dizer nunca",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/062.mp3",
+      "startSeconds": 199.735,
+      "endSeconds": 200.972
+    },
+    {
+      "id": "063",
+      "order": 63,
+      "text": "Ne-never say never (never say it)",
+      "translation": "Nun-nunca diga nunca (nunca diga isso)",
+      "words": [
+        {
+          "text": "Ne-never",
+          "translation": "nun-nunca",
+          "standardForm": "never",
+          "acceptedForms": [
+            "Ne-never",
+            "ne-never",
+            "never",
+            "ne never"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/063.mp3",
+      "startSeconds": 200.972,
+      "endSeconds": 203.447
+    },
+    {
+      "id": "064",
+      "order": 64,
+      "text": "Ne-never say never (never say it)",
+      "translation": "Nun-nunca diga nunca (nunca diga isso)",
+      "words": [
+        {
+          "text": "Ne-never",
+          "translation": "nun-nunca",
+          "standardForm": "never",
+          "acceptedForms": [
+            "Ne-never",
+            "ne-never",
+            "never",
+            "ne never"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/064.mp3",
+      "startSeconds": 203.447,
+      "endSeconds": 205.921
+    },
+    {
+      "id": "065",
+      "order": 65,
+      "text": "Ne-never say never (never say it)",
+      "translation": "Nun-nunca diga nunca (nunca diga isso)",
+      "words": [
+        {
+          "text": "Ne-never",
+          "translation": "nun-nunca",
+          "standardForm": "never",
+          "acceptedForms": [
+            "Ne-never",
+            "ne-never",
+            "never",
+            "ne never"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/065.mp3",
+      "startSeconds": 205.921,
+      "endSeconds": 208.395
+    },
+    {
+      "id": "066",
+      "order": 66,
+      "text": "And never say never (no, no, never say never)",
+      "translation": "E nunca dizer nunca (não, não, nunca diga nunca)",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "no",
+          "translation": "não",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "no",
+          "translation": "não",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/066.mp3",
+      "startSeconds": 208.395,
+      "endSeconds": 210.869
+    },
+    {
+      "id": "067",
+      "order": 67,
+      "text": "Ne-never say never (never say it)",
+      "translation": "Nun-nunca diga nunca (nunca diga isso)",
+      "words": [
+        {
+          "text": "Ne-never",
+          "translation": "nun-nunca",
+          "standardForm": "never",
+          "acceptedForms": [
+            "Ne-never",
+            "ne-never",
+            "never",
+            "ne never"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/067.mp3",
+      "startSeconds": 210.869,
+      "endSeconds": 213.344
+    },
+    {
+      "id": "068",
+      "order": 68,
+      "text": "Ne-never say never (no, no, never say it)",
+      "translation": "Nun-nunca diga nunca (não, não, nunca diga isso)",
+      "words": [
+        {
+          "text": "Ne-never",
+          "translation": "nun-nunca",
+          "standardForm": "never",
+          "acceptedForms": [
+            "Ne-never",
+            "ne-never",
+            "never",
+            "ne never"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "no",
+          "translation": "não",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "no",
+          "translation": "não",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "it",
+          "translation": "isso",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/068.mp3",
+      "startSeconds": 213.344,
+      "endSeconds": 215.818
+    },
+    {
+      "id": "069",
+      "order": 69,
+      "text": "Ne-never say never",
+      "translation": "Nun-nunca diga nunca",
+      "words": [
+        {
+          "text": "Ne-never",
+          "translation": "nun-nunca",
+          "standardForm": "never",
+          "acceptedForms": [
+            "Ne-never",
+            "ne-never",
+            "never",
+            "ne never"
+          ],
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/069.mp3",
+      "startSeconds": 215.818,
+      "endSeconds": 218.292
+    },
+    {
+      "id": "070",
+      "order": 70,
+      "text": "And never say never (never, never, never)",
+      "translation": "Nunca diga nunca (nunca, nunca, nunca)",
+      "words": [
+        {
+          "text": "And",
+          "translation": "e",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "say",
+          "translation": "dizer",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": true
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        },
+        {
+          "text": "never",
+          "translation": "nunca",
+          "requiredForRecognition": false
+        }
+      ],
+      "audioPath": "assets/songs/never_say_never/phrases/070.mp3",
+      "startSeconds": 218.292,
+      "endSeconds": 223.735
+    }
+  ],
+  "wordRecognitionFormat": {
+    "standardForm": "Forma padronizada da palavra ou expressão.",
+    "acceptedForms": "Lista de grafias ou formas alternativas válidas para reconhecimento.",
+    "requiredForRecognition": "Indica se a palavra deve ser exigida na avaliação; vocalizações podem usar false."
+  }
+}
