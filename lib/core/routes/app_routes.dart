@@ -2,12 +2,8 @@ import 'dart:async';
 
 import 'package:get/get.dart';
 
+import '../di/app_dependencies.dart';
 import '../../modules/home/presentation/pages/home_page.dart';
-import '../../modules/music/data/repositories/asset_song_repository.dart';
-import '../../modules/music/data/repositories/shared_preferences_learning_progress_repository.dart';
-import '../../modules/music/data/services/flutter_tts_phrase_synthesizer.dart';
-import '../../modules/music/data/services/phrase_audio_player.dart';
-import '../../modules/music/data/services/whisper_voice_practice_service.dart';
 import '../../modules/music/domain/entities/song.dart';
 import '../../modules/music/domain/repositories/learning_progress_repository.dart';
 import '../../modules/music/domain/repositories/song_repository.dart';
@@ -38,8 +34,7 @@ abstract final class AppRoutes {
       name: home,
       page: () => const HomePage(),
       binding: BindingsBuilder(() {
-        _registerSongRepository();
-        _registerLearningProgressRepository();
+        AppDependencies.registerRepositories();
         Get.lazyPut<HomeProgressController>(
           () => HomeProgressController(
             songRepository: Get.find<SongRepository>(),
@@ -52,8 +47,7 @@ abstract final class AppRoutes {
       name: musicLibrary,
       page: () => const MusicLibraryPage(),
       binding: BindingsBuilder(() {
-        _registerSongRepository();
-        _registerLearningProgressRepository();
+        AppDependencies.registerRepositories();
         Get.lazyPut<LibraryController>(
           () => LibraryController(
             songRepository: Get.find<SongRepository>(),
@@ -66,8 +60,7 @@ abstract final class AppRoutes {
       name: songDetails,
       page: () => const SongDetailsPage(),
       binding: BindingsBuilder(() {
-        _registerSongRepository();
-        _registerLearningProgressRepository();
+        AppDependencies.registerRepositories();
         Get.lazyPut<SongDetailsController>(
           () => SongDetailsController(
             song: _requiredSongArgument(),
@@ -87,12 +80,8 @@ abstract final class AppRoutes {
         return const LearningPage();
       },
       binding: BindingsBuilder(() {
-        _registerSongRepository();
-        _registerLearningProgressRepository();
-        _registerPhraseAudioService();
-        _registerPhraseTtsService();
-        _registerPhraseAttemptEvaluator();
-        _registerVoicePracticeService();
+        AppDependencies.registerRepositories();
+        AppDependencies.registerLearningServices();
         Get.lazyPut<LearningController>(
           () => LearningController(
             song: _requiredSongArgument(),
@@ -110,47 +99,6 @@ abstract final class AppRoutes {
     ),
     GetPage<dynamic>(name: profile, page: () => const ProfilePage()),
   ];
-
-  static void _registerSongRepository() {
-    if (!Get.isRegistered<SongRepository>()) {
-      Get.lazyPut<SongRepository>(AssetSongRepository.new, fenix: true);
-    }
-  }
-
-  static void _registerLearningProgressRepository() {
-    if (!Get.isRegistered<LearningProgressRepository>()) {
-      Get.lazyPut<LearningProgressRepository>(
-        SharedPreferencesLearningProgressRepository.new,
-        fenix: true,
-      );
-    }
-  }
-
-  static void _registerPhraseAudioService() {
-    if (!Get.isRegistered<PhraseAudioService>()) {
-      Get.lazyPut<PhraseAudioService>(JustAudioPhrasePlayer.new);
-    }
-  }
-
-  static void _registerPhraseTtsService() {
-    if (!Get.isRegistered<PhraseTtsService>()) {
-      Get.lazyPut<PhraseTtsService>(FlutterTtsPhraseSynthesizer.new);
-    }
-  }
-
-  static void _registerVoicePracticeService() {
-    if (!Get.isRegistered<VoicePracticeService>()) {
-      Get.lazyPut<VoicePracticeService>(WhisperVoicePracticeService.new);
-    }
-  }
-
-  static void _registerPhraseAttemptEvaluator() {
-    if (!Get.isRegistered<PhraseAttemptEvaluator>()) {
-      Get.lazyPut<PhraseAttemptEvaluator>(
-        WordAlignmentPhraseAttemptEvaluator.new,
-      );
-    }
-  }
 
   static Song _requiredSongArgument() {
     final Object? argument = Get.arguments;
